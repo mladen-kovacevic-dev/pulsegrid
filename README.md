@@ -1,3 +1,5 @@
+> **FTN Novi Sad (PSI / E3) — Predmet:** **ODP** — *Osnove distribuiranog programiranja* (Timski projekat)
+
 # PulseGrid
 
 **PulseGrid** is a distributed full-stack esports tournament and team-management platform built with **React + TypeScript**, **Node.js + Express + TypeScript**, and a containerized **MySQL 8 Master + 2 Read-Replica** database cluster orchestrated via **Docker Compose**.
